@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pau Meeting Travel Routes</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIINfQgu7XT4fP95Ck0A9bbcyw6HDxPE1d8="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar" aria-label="Travel route statistics">
+        <div class="sidebar__header">
+          <p class="eyebrow">Functional Kick Off Workshop</p>
+          <h1>Travel to Pau</h1>
+          <p class="summary">Employee flight routes into Pau, France for the meeting.</p>
+        </div>
+
+        <section class="stat-grid" aria-label="Summary statistics">
+          <div class="stat">
+            <span class="stat__label">Travellers</span>
+            <strong id="total-attendees">0</strong>
+          </div>
+          <div class="stat">
+            <span class="stat__label">One-way km</span>
+            <strong id="one-way-distance">0</strong>
+          </div>
+          <div class="stat">
+            <span class="stat__label">Return km</span>
+            <strong id="return-distance">0</strong>
+          </div>
+        </section>
+
+        <section class="panel-section">
+          <h2>By origin</h2>
+          <div id="origin-breakdown" class="breakdown-list"></div>
+        </section>
+
+        <details class="panel-section route-details">
+          <summary>By route</summary>
+          <div id="route-breakdown" class="route-list"></div>
+        </details>
+      </aside>
+
+      <section class="map-panel" aria-label="Map of employee travel routes">
+        <div class="map-legend" aria-hidden="true">
+          <span><i class="legend-dot legend-dot--origin"></i>Origin</span>
+          <span><i class="legend-dot legend-dot--connection"></i>Connection</span>
+          <span><i class="legend-dot legend-dot--destination"></i>Destination</span>
+        </div>
+        <div id="map"></div>
+      </section>
+    </main>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script src="app.js"></script>
+  </body>
+</html>
