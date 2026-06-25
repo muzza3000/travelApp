@@ -2,6 +2,7 @@ const cities = {
   london: { name: "London", coords: [51.47, -0.4543] },
   houston: { name: "Houston", coords: [29.9902, -95.3368] },
   beijing: { name: "Beijing", coords: [40.0799, 116.6031] },
+  aberdeen: { name: "Aberdeen", coords: [57.2019, -2.1978] },
   stavanger: { name: "Stavanger", coords: [58.8767, 5.6378] },
   bergen: { name: "Bergen", coords: [60.2934, 5.2181] },
   oslo: { name: "Oslo", coords: [60.1976, 11.1004] },
@@ -21,10 +22,11 @@ const routes = [
   { id: "london-pau", people: 2, stops: ["london", "pau"] },
   { id: "houston-paris-pau", people: 1, stops: ["houston", "paris", "pau"] },
   { id: "beijing-paris-pau", people: 4, stops: ["beijing", "paris", "pau"] },
+  { id: "aberdeen-paris-pau", people: 1, stops: ["aberdeen", "paris", "pau"] },
   { id: "stavanger-paris-pau", people: 1, stops: ["stavanger", "paris", "pau"] },
   { id: "bergen-paris-pau", people: 1, stops: ["bergen", "paris", "pau"] },
   { id: "oslo-amsterdam-pau", people: 1, stops: ["oslo", "amsterdam", "pau"] },
-  { id: "paris-pau", people: 1, stops: ["paris", "pau"] },
+  { id: "paris-pau", people: 2, stops: ["paris", "pau"] },
 ];
 
 const routeColor = "#0140dc";
